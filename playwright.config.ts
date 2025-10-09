@@ -30,7 +30,7 @@ export default defineConfig({
     httpCredentials: {
       username: 'guest',
       password: 'welcome2qauto',
-    }
+    },
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'retain-on-failure',
