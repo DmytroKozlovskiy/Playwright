@@ -18,6 +18,7 @@
   "homepage": "https://github.com/DmytroKozlovskiy/Playwright#readme",
   "devDependencies": {
     "@playwright/test": "^1.56.0",
-    "@types/node": "^24.7.0"
+    "@types/node": "^24.7.0",
+    "dotenv": "^17.2.3"
   }
 }
